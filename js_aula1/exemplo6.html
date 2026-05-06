@@ -1,0 +1,22 @@
+<!-- 6 - DOM -->
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="tarefa" placeholder="Digite uma tarefa">
+<button onclick="adicionar()">Adicionar</button>
+
+<ul id="lista"></ul>
+
+<script>
+function adicionar() {
+  let texto = document.getElementById("tarefa").value;
+  let li = document.createElement("li");
+  li.innerHTML = texto;
+
+  document.getElementById("lista").appendChild(li);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!-- 5 - variaveis -->
+
+<!DOCTYPE html>
+
+<html>
+<body>
+
+<button onclick="contar()">Clique aqui</button>
+
+<p id="contador">0</p>
+
+<script>
+let cliques = 0;
+
+function contar() {
+  cliques++;
+  document.getElementById("contador").innerHTML = cliques;
+
+  if(cliques>30){
+    alert("Você está clicando demais!!");
+  }
+}
+</script>
+
+</body>
+</html>
+

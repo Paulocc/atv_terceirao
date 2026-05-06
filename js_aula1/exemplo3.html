@@ -1,0 +1,28 @@
+<!-- 3 - condição -->
+
+<!DOCTYPE html>
+
+<html>
+<body>
+
+<input type="number" id="idade" placeholder="Digite sua idade">
+<button onclick="verificar()">Verificar</button>
+
+<p id="resposta"></p>
+
+<script>
+function verificar() {
+  let idade = document.getElementById("idade").value;
+
+  if (idade >= 18) {
+    console.log("Idade que entrou: " + idade);
+    document.getElementById("resposta").innerHTML = "Maior de idade";
+  } else {
+    console.log("Idade que entrou: " + idade);
+    document.getElementById("resposta").innerHTML = "Menor de idade";
+  }
+}
+</script>
+
+</body>
+</html>
